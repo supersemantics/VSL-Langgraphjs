@@ -113,4 +113,4 @@ against the built `dist/` output.
 
 ## License
 
-MIT -- see LICENSE. Copyright Super Semantics.
+Apache License 2.0. See [LICENSE](https://github.com/supersemantics/VSL-Langgraphjs/blob/HEAD/LICENSE). Copyright Super Semantics.

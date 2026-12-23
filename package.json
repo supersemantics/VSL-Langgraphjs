@@ -1,8 +1,8 @@
 {
   "name": "@supersemantics/vsl-langgraph",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "LangGraph.js adapter for VSL (VERBA Specification Language) governance primitives -- TypeScript port of vsl-langgraph, implementing vsl-core's VSLAdapter conformance contract.",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/supersemantics/VSL-Langgraphjs.git"

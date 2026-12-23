@@ -2,6 +2,14 @@
 
 What changed in each release, and why. Newest first.
 
+## 0.2.1 (2026-12-23, tag `v0.2.1`): Apache License 2.0
+
+**Before:** the MIT License.
+
+**After:** the Apache License 2.0, which also gives users a licence to any patents contributors hold on their work. Nothing else changes: the code behaves as in 0.2.0.
+
+Versions up to 0.2.0 stay under the MIT License.
+
 ## 0.2.0 (2026-11-27, tag `v0.2.0`): vsl-corejs 0.3, no F2 claims
 
 **Before:** vsl-langgraph required `@supersemantics/vsl-core` `^0.2.3`, and every gate in the README
