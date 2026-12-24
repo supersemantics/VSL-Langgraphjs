@@ -2,7 +2,7 @@
 
 What changed in each release, and why. Newest first.
 
-## 0.3.0 (not yet released): works with vsl-core for JavaScript 0.4
+## 0.3.0 (2026-12-24, tag `v0.3.0`): works with vsl-core for JavaScript 0.4
 
 **Before:** a rule that returned the text `"false"` or the number `1` passed. It required `@supersemantics/vsl-core` `^0.3.0`.
 
