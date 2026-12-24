@@ -118,3 +118,11 @@ describe("LangGraphAdapter gate behavior", () => {
     }
   });
 });
+
+describe("a rule that does not answer true or false", () => {
+  it.each(["false", 0, 1, null])("%j is an error, not a decision", async (value) => {
+    const rule = async () => value as unknown as boolean;
+    const gate = new LangGraphAdapter().compileInvariant(new Invariant({ name: "cap", description: "d", rule }));
+    await expect(gate({})).rejects.toThrow(/must return a boolean/);
+  });
+});

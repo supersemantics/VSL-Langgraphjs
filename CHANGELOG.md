@@ -2,6 +2,12 @@
 
 What changed in each release, and why. Newest first.
 
+## 0.3.0 (not yet released): works with vsl-core for JavaScript 0.4
+
+**Before:** a rule that returned the text `"false"` or the number `1` passed. It required `@supersemantics/vsl-core` `^0.3.0`.
+
+**After:** a rule must return `true` or `false`. Anything else throws a `TypeError` and the node does not run. It requires `@supersemantics/vsl-core` `^0.4.0`.
+
 ## 0.2.1 (2026-12-23, tag `v0.2.1`): Apache License 2.0
 
 **Before:** the MIT License.
