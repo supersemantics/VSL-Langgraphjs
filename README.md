@@ -87,7 +87,7 @@ npm install @supersemantics/vsl-langgraph
 ```
 
 This installs `@supersemantics/vsl-core` and `@langchain/langgraph` with it. If your own code also
-imports `@supersemantics/vsl-core`, depend on a compatible version (`^0.3.0`), so npm installs one
+imports `@supersemantics/vsl-core`, depend on a compatible version (`^0.4.0`), so npm installs one
 copy: `gatedNode` recognises a denial with `instanceof`.
 
 ## Layout
@@ -104,7 +104,7 @@ tests/
 
 ## Status
 
-Alpha. 19 tests pass, 100% statement/branch/function/line coverage on
+Alpha. 23 tests pass, 100% statement/branch/function/line coverage on
 `src/`. Verified against the real `@langchain/langgraph` package (not
 mocks): a real `StateGraph` compiled and run end-to-end, confirming a
 gated node is skipped entirely on denial and the graph routes correctly.
