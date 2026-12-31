@@ -2,7 +2,7 @@
 
 What changed in each release, and why. Newest first.
 
-## 0.3.1: the guide names the right vsl-core version
+## 0.3.1 (2027-01-01, tag `v0.3.1`): the guide names the right vsl-core version
 
 **Before:** the Install section said to depend on `@supersemantics/vsl-core` `^0.3.0`. This package needs `^0.4.0`, so npm installed two copies. `gatedNode` then didn't recognise a denial from a gate compiled with vsl-core's own `PlainJsReferenceAdapter`: the node still didn't run, but the graph crashed instead of going to the blocked step.
 
